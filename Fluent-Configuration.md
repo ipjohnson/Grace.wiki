@@ -10,3 +10,13 @@ The fluent interface has a number of different ways to export types and assembli
 * **Export(Type type)**
 
 * **Export(IEnumerable<Type> types)**
+
+* **ExportInstance&lt;T&gt;(T instance)**
+
+* **ExportInstance&lt;T&gt;(ExportFunction&lt;T&gt; instanceFunction)**
+
+* **SimpleExport&lt;T&gt;()**
+
+* **SimpleExport(Type type)**
+
+* **AddExportStrategy(IExportStrategy exportStrategy)**

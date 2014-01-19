@@ -14,6 +14,13 @@ The fluent interface has a number of different ways to export types and assembli
 
 * **Export(IEnumerable<Type> types)** - used to register multiple types in one pass. 
 
+```csharp
+  container.Configure(c => c.Export(Types.FromThisAssembly()).
+                             ByInterface(typeof(ISomeInterface)).
+                             Select(TypesThat.HaveAttribute<SomeAttribute>()));
+```
+Note: Types.FromThisAssembly() is in the Grace.Net package
+
 * **ExportInstance&lt;T&gt;(ExportFunction&lt;T&gt; instanceFunction)** - using this method you can provide a function that will be used to export rather than allowing the framework being involved. This is the preferred way to export a type using a function. 
 
 ```csharp

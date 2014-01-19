@@ -12,7 +12,7 @@ The fluent interface has a number of different ways to export types and assembli
   container.Configure(c => c.Export(typeof(SomeType)).As(typeof(ISomeInterface)));
 ```
 
-* **Export(IEnumerable<Type> types)** - used to register multiple types in one pass. 
+* **Export(IEnumerable<Type> types)** - used to register multiple types in one pass. There are a number of different options that allow you to control which types to export and by which interface.
 
 ```csharp
   container.Configure(c => c.Export(Types.FromThisAssembly()).

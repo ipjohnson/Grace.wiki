@@ -23,9 +23,9 @@ The container has one constructor that has 3 optional parameters
 ## Configuration
 When configuring the container you have a choice to make up front. Do you want to use the Fluent Interface to configure the container or do you want to use attributes (similar to MEF)
 
-* [Fluent Configuration] - Using this method you register class individually or in bulk using the fluent interface. Above is an example of registering one type using the fluent interface
+* [Fluent Configuration](https://github.com/ipjohnson/Grace/wiki/Fluent-Configuration) - Using this method you register class individually or in bulk using the fluent interface. Above is an example of registering one type using the fluent interface
 
-* [Attribute Configuration] - Using this method you apply attributes to your class that direct the container on how to configure and export your type. 
+* Attribute Configuration - Using this method you apply attributes to your class that direct the container on how to configure and export your type. 
 
 Note: You can do both attribute and fluent in the same container, it's really up to you how you want to put your application together
 

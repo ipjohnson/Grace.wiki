@@ -38,3 +38,9 @@ Now it's time to locate an export, you have two choices Locate and LocateAll.
 * **LocateAll** - Locates a collection of exports, if no filter is provided all exports that meet the conditions for exporting will be included in the return set. When locating by Type you can use the generic overload which returns back an IEnumerable<T> versus the IEnumerable<object> returned by other overloads. 
 
 Note: There are a set of C# extensions for LocateByKey for locating when an export was registered with a key but they are just wrappers around Locate using the filtering ability of Locate.
+
+## Advanced Topics
+
+* [Collections](https://github.com/ipjohnson/Grace/wiki/Collections) - importing collections is supported by grace IEnumerable, IList, Array and more
+* [Special Types](https://github.com/ipjohnson/Grace/wiki/Special-Types) - Types such as Func<T>, Owned<T> and Lazy<T> are supported out of the box.
+* [Injection Context](https://github.com/ipjohnson/Grace/wiki/Injection-Context) - Every time the container resolved an export a new Injection Context is created and used through the injection.

@@ -1,6 +1,6 @@
-In addition to collections there are some other types that the container will auto resolve for you.
+In addition to collections there are other types that the container will auto resolve for you.
 
-* **Lazy&lt;T&gt;**
+* **Lazy&lt;T&gt;** - 
 
 * **Owned&lt;T&gt;**
 

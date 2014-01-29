@@ -6,7 +6,7 @@ Below is a list of collections that can imported and what class implements them
 * **ReadOnlyCollection&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
 * **IReadOnlyList&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
 * **IReadOnlyCollection&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
-* **T[]** - importing arrays is supported out of the box
+* **T[ ]** - importing arrays is supported out of the box
 * **Custom Collections** - any class that implements ICollection&lt;T&gt; can be imported, this includes List&lt;Tgt; and ObservableCollection&lt;T&gt;
 
 

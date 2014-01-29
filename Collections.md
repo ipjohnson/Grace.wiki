@@ -9,4 +9,20 @@ Below is a list of collections that can imported and what class implements them
 * **T[ ]** - an array will be created with a length matching the number of imports returned
 * **Custom Collections** - any class that implements ICollection&lt;T&gt; can be imported, this includes List&lt;Tgt; and ObservableCollection&lt;T&gt;
 
+### Filtering Exports
+In certain situation is can be useful to import only certain exports and not others. To help address this usecase you can provide a filter to be applied when locating exports. Below is an example of importing classes that are attributed with CustomAttribute. 
+```CSharp
+container.Configure(c => c.Export<SomeType>().
+                           WithCtorCollectionParam<IReadOnlyCollection<ISomeDependency>>().
+                           Consider(ExportsThat.HaveAttribute<CustomAttribute>>()));
+```
 
+### Sorting Collections
+Another common use case when working with collection is applying a sort order. By default exports are ordered by their environment, priority (assigned when exported) and finally class name. If this order doesn't work then you have the option of applying a sort order during importing. Below is an example of sorting a readonly collection by the Name property on ISomeDependency. 
+```CSharp
+container.Configure(c => c.Export<SomeType>().
+                           WithCtorCollectionParam<IReadOnlyCollection<ISomeDependency>>().
+                           SortByProperty(x => x.Name));
+```
+
+Note: SortBy is provided so you can do more advanced sorting than just by property

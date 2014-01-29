@@ -13,7 +13,7 @@ Below is a list of collections that can imported and what class implements them
 In certain situation is can be useful to import only certain exports and not others. To help address this usecase you can provide a filter to be applied when locating exports. Below is an example of importing classes that are attributed with CustomAttribute. 
 ```CSharp
 container.Configure(c => c.Export<SomeType>().
-                           WithCtorCollectionParam<IReadOnlyCollection<ISomeDependency>>().
+                           WithCtorCollectionParam<IReadOnlyCollection<ISomeDependency>,ISomeDependency>().
                            Consider(ExportsThat.HaveAttribute<CustomAttribute>>()));
 ```
 
@@ -21,7 +21,7 @@ container.Configure(c => c.Export<SomeType>().
 Another common use case when working with collection is applying a sort order. By default exports are ordered by their environment, priority (assigned when exported) and finally class name. If this order doesn't work then you have the option of applying a sort order during importing. Below is an example of sorting a readonly collection by the Name property on ISomeDependency. 
 ```CSharp
 container.Configure(c => c.Export<SomeType>().
-                           WithCtorCollectionParam<IReadOnlyCollection<ISomeDependency>>().
+                           WithCtorCollectionParam<IReadOnlyCollection<ISomeDependency>,ISomeDependency>().
                            SortByProperty(x => x.Name));
 ```
 

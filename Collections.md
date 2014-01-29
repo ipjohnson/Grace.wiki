@@ -7,7 +7,7 @@ Below is a list of collections that can imported and what class implements them
 * **IReadOnlyList&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
 * **IReadOnlyCollection&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
 * **T[ ]** - an array will be created with a length matching the number of imports returned
-* **Custom Collections** - any class that implements ICollection&lt;T&gt; can be imported, this includes List&lt;Tgt; and ObservableCollection&lt;T&gt;
+* **Custom Collections** - any class that implements ICollection&lt;T&gt; can be imported, this includes List&lt;T&gt; and ObservableCollection&lt;T&gt;
 
 ### Filtering Exports
 In certain situation is can be useful to import only certain exports and not others. To help address this usecase you can provide a filter to be applied when locating exports. Below is an example of importing classes that are attributed with CustomAttribute. 

@@ -1,3 +1,12 @@
-* **List&lt;T&gt;, IList&lt;T&gt;, ICollection&lt;T&gt;, and IEnumerable&lt;T&gt;**
-* **ReadOnlyCollection&lt;T&gt;, IReadOnlyList&lt;T&gt;, IReadOnlyCollection&lt;T&gt;**
-* **T[]**
+Below is a list of collections that can imported and what class implements them
+
+* **IList&lt;T&gt;** - implemented using List&lt;T&gt;
+* **ICollection&lt;T&gt;** - implemented using List&lt;T&gt;
+* **IEnumerable&lt;T&gt;** - implemented using List&lt;T&gt;
+* **ReadOnlyCollection&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
+* **IReadOnlyList&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
+* **IReadOnlyCollection&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
+* **T[]** - importing arrays is supported out of the box
+* **Custom Collections** - any class that implements ICollection&lt;T&gt; can be imported, this includes List&lt;Tgt; and ObservableCollection&lt;T&gt;
+
+

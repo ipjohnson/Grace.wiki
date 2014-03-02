@@ -2,7 +2,7 @@ In addition to collections there are other types that the container will auto re
 
 * **Lazy&lt;T&gt;** - importing a Lazy object defers the construction of T till later. 
 
-* **Owned&lt;T&gt;** - allows the developer to control the disposal life of T and all it's children. When disposed it will dispose all children.
+* **Owned&lt;T&gt;** - allows the developer to control the disposal life of T and all it's children. When disposed it will dispose all children. It's especially useful when combined with Func like so Func&lt;Owned&lt;T&gt;&gt;
 
 * **Meta&lt;T&gt;** - provides meta data about the type that was imported
 

@@ -7,7 +7,7 @@ During an injection IDisposable objects will be added to the disposal scope in t
 This is the current requesting scope for the injection, usually it is the scope that the Locate call originated in but it can be swapped with different scope depending on Lifestyle containers. 
 
 ### Export
-The Export method allows you to register exports by type that can be used for that injection. Exports that have a transient lifestyle (Transient, PerRequest, PerScope, etc) will try and locate an export first from the Context then from RequestingScope -> RequestingScope -> etc. This allows you to provide overrides for each injection rather than having to register a func with the container.
+The Export method allows you to register exports by type that can be used for that injection. Exports that have a transient lifestyle (Transient, PerRequest, PerScope, etc) will try and locate an export first from the Context then from RequestingScope -> RequestingScope.ParentScope -> etc. This allows you to provide overrides for each injection rather than having to register a func with the container.
 
 ```cs
 ISomeClass someClass = new SomeImpl();

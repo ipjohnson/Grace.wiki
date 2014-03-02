@@ -44,3 +44,4 @@ Note: There are a set of C# extensions for LocateByKey for locating when an expo
 * [Collections](https://github.com/ipjohnson/Grace/wiki/Collections) - importing collections is supported by grace IEnumerable, IList, Array and more
 * [Special Types](https://github.com/ipjohnson/Grace/wiki/Special-Types) - Types such as Func&lt;T&gt;, Owned&lt;T&gt; and Lazy&lt;T&gt; are supported out of the box.
 * [Injection Context](https://github.com/ipjohnson/Grace/wiki/Injection-Context) - Every time the container resolved an export a new Injection Context is created and used through the injection.
+* [WhatDoIHave](https://github.com/ipjohnson/Grace/wiki/WhatDoIHave) - an extension to gather information about an injection scope

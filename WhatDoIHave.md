@@ -1,4 +1,4 @@
-WhatDoIHave is an extension method for the IExportLocator inteface that generates a string represention of the configuration information for the container or injection scope it's executed on.  
+WhatDoIHave is an extension method for the IExportLocator inteface that generates configuration information as a string for the container or injection scope it's executed on.  
 
 ### Container example
 Below is an example of configuring a container and then printing the output to the console

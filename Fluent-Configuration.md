@@ -21,6 +21,18 @@ The fluent interface has a number of different ways to export types and assembli
 ```
 Note: Types.FromThisAssembly() is in the Grace.Net package
 
+* **Linq Bulk Configuration** - If you are more comfortable with Linq you can use it to select which Types to export and then configure the exports. 
+
+```cs
+DependencyInjectionContainer container = new DependencyInjectionContainer();
+
+container.Configure(c => (from type in Types.FromThisAssembly() 
+                          where type.Namespace.Contains("Simple")
+                          select type)
+                         .ExportTo(c)
+                         .ByInterfaces());
+```
+
 * **ExportInstance&lt;T&gt;(ExportFunction&lt;T&gt; instanceFunction)** - using this method you can provide a function that will be used to export rather than allowing the framework being involved. This is the preferred way to export a type using a function. 
 
 ```csharp
@@ -55,16 +67,4 @@ Note: Types.FromThisAssembly() is in the Grace.Net package
 
 ```csharp
   container.Configure(c => c.AddExportStrategy(exportStrategy));
-```
-
-* **Linq Bulk Configuration** - If you are more comfortable with Linq you can use it to select which Types to export and then configure the exports. 
-
-```cs
-DependencyInjectionContainer container = new DependencyInjectionContainer();
-
-container.Configure(c => (from type in Types.FromThisAssembly() 
-                          where type.Namespace.Contains("Simple")
-                          select type)
-                         .ExportTo(c)
-                         .ByInterfaces());
 ```

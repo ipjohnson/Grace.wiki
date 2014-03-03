@@ -45,7 +45,7 @@ Note: Types.FromThisAssembly() is in the Grace.Net package
   container.Configure(c => c.SimpleExport<SomeType>().As<ISomeInterface>());
 ```
 
-* **SimpleExport(Type type)**using this method you can export a type as a specific name. As the name implies this method only support simple constructor injection and not property injection nor method injection. It's designed to be used when registration time is import, most of the time registration is done at start up as a one time cost. SimpleExport is designed to be used when you are registering an export on each request (such as in Nancy per request setup).
+* **SimpleExport(Type type)** - using this method you can export a type as a specific name. As the name implies this method only support simple constructor injection and not property injection nor method injection. It's designed to be used when registration time is import, most of the time registration is done at start up as a one time cost. SimpleExport is designed to be used when you are registering an export on each request (such as in Nancy per request setup).
 
 ```csharp
   container.Configure(c => c.SimpleExport(typeof(SomeType)).As<ISomeInterface>());
@@ -55,4 +55,16 @@ Note: Types.FromThisAssembly() is in the Grace.Net package
 
 ```csharp
   container.Configure(c => c.AddExportStrategy(exportStrategy));
+```
+
+* **Linq Bulk Configuration** - If you are more comfortable with Linq you can use it to select which Types to export and then configure the exports. 
+
+```cs
+DependencyInjectionContainer container = new DependencyInjectionContainer();
+
+container.Configure(c => (from type in Types.FromThisAssembly() 
+                          where type.Namespace.Contains("Simple")
+                          select type)
+                         .ExportTo(c)
+                         .ByInterfaces());
 ```

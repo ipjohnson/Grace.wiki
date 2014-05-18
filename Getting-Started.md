@@ -35,7 +35,7 @@ Note: You can do both attribute and fluent in the same container, it's really up
 Now it's time to locate an export, you have two choices Locate and LocateAll.
 
 * **Locate** - Locates a single instance by either name or Type, there are multiple overloads with optional parameters for each to allow you the greatest flexibility over which exports you construct. When there are multiple exports by the name or type they are sorted based on Environment then priority and the first one meeting conditions will be returned. 
-* **LocateAll** - Locates a collection of exports, if no filter is provided all exports that meet the conditions for exporting will be included in the return set. When locating by Type you can use the generic overload which returns back an IEnumerable<T> versus the IEnumerable<object> returned by other overloads. 
+* **LocateAll** - Locates a collection of exports, if no filter is provided all exports that meet the conditions for exporting will be included in the return set. When locating by Type you can use the generic overload which returns back an IEnumerable&lt;T&gt; versus the IEnumerable&lt;object&gt; returned by other overloads. 
 
 Note: There are a set of C# extensions for LocateByKey for locating when an export was registered with a key but they are just wrappers around Locate using the filtering ability of Locate.
 

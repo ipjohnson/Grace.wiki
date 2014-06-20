@@ -6,6 +6,7 @@ The fluent interface has a number of different ways to export types and assembli
   container.Configure(c => c.Export<SomeType>().As<ISomeInterface>());
 ```
 
+<br/>
 
 * **Export(Type type)** - used to export a single type when it's not possible to use the Generic interface. One reason to use this method would be to register an open generic type, another use could be that you don't know the type you are going to register till runtime
 

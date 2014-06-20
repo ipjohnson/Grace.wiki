@@ -45,12 +45,6 @@ container.Configure(c => (from type in Types.FromThisAssembly()
   container.Configure(c => c.ExportInstance(someInstance).As<ISomeInterface>());
 ```
 
-* **ExportFunc&lt;T&gt;(ExportFunction&lt;T&gt; exportFunction)** - using this method you can specify how an object is constructed. It's only recommended to use this method if you need to construct and object and then specify automatic property injection or method injection.
-
-```csharp
-  container.Configure(c => c.ExportFunc((scope,context) => new SomeType()).As<ISomeInterface>());
-```
-
 * **SimpleExport&lt;T&gt;()** - using this method you can export a type as a specific name. As the name implies this method only support simple constructor injection and not property injection nor method injection. It's designed to be used when registration time is import, most of the time registration is done at start up as a one time cost. SimpleExport is designed to be used when you are registering an export on each request (such as in Nancy per request setup).
 
 ```csharp

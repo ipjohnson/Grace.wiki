@@ -41,7 +41,7 @@ container.Configure(c => (from type in Types.FromThisAssembly()
 
 <br/>
 
-* **ExportInstance&lt;T&gt;(ExportFunction&lt;T&gt; instanceFunction)** - using this method you can provide a function that will be used to export rather than allowing the framework being involved. This is the preferred way to export a type using a function. 
+* **ExportInstance&lt;T&gt;(ExportFunction&lt;T&gt; instanceFunction)** - using this method you can provide a function that will be used to export rather than allowing the framework to compile a delegate for export.
 
 ```csharp
   container.Configure(c => c.ExportInstance(

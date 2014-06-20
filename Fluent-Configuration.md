@@ -16,12 +16,13 @@ The fluent interface has a number of different ways to export types and assembli
 
 <br/>
 
-* **Export(IEnumerable<Type> types)** - used to register multiple types in one pass. There are a number of different options that allow you to control which types to export and by which interface.
+* **Export(IEnumerable<Type> types)** - used to register multiple types in one pass. Grace provides a very rich interface for exporting many classes at a time. Using Select and Exclude you can decide which types to export as well as many other options to help automate registration.
 
 ```csharp
   container.Configure(c => c.Export(Types.FromThisAssembly()).
-                             ByInterface(typeof(ISomeInterface)).
-                             Select(TypesThat.HaveAttribute<SomeAttribute>()));
+                             ByInterfaces().
+                             Select(TypesThat.HaveAttribute<SomeAttribute>().Or.
+                                              HaveAttribute<OtherAttribute>()));
 ```
 Note: Types.FromThisAssembly() is in the Grace.Net package
 

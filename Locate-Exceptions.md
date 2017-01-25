@@ -84,19 +84,6 @@ Dropped 42 entries
 
 ```
 
-### DisposalScopeMissingException
-This exception is thrown when an IDisposable object is trying to be constructed but the DisposalScope on the InjectionContext is null. Usually this happens because the WeakSingleton lifestyle is used and one of it's children is an IDisposable. 
-
-Below is an example exception message from one of Grace's unit test
-```
-Disposal Scope was missing when activating type DisposableService
-
-1 Locate by type IImportDisposableService in scope 'RootScope' 
-2 Activating type ImportDisposableService with lifestyle WeakSingletonLifestyle
-3 Importing  constructor parameter disposableService using type IDisposableService
-4 Activating type DisposableService 
-```
-
 ### GeneralLocateException
 This exception is thrown when another exception has been caught and needs to be wrapped. The reason for wrapping the exception is to allow you to see the history of the exception and which strategy generated the exception
 

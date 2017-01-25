@@ -3,13 +3,21 @@ The following exceptions can be thrown when calling Locate or LocateAll. They al
 ### MissingDependencyException
 This exception is thrown when a dependency can't be found, usually this means that something didn't get registered.
 
-Below is an example exception message from a unit test
-```
-Could not locate IBasicService for parameter basicService on ImportConstructorService
+Below is an example unit test and the message generated
 
-1 Locate by type IImportConstructorService in scope 'RootScope' 
-2 Activating type ImportConstructorService 
-3 Importing  constructor parameter basicService using type IBasicService
+
+```
+[Fact]
+public void LocateException_Thrown_When_Dependency_Missing()
+{
+  var container = new DependencyInjectionContainer();
+
+  Assert.Throws<LocateException>(() => container.Locate<DependentService<IBasicService>>());
+}
+
+Could not locate Type Grace.Tests.Classes.Simple.IBasicService
+1 Importing Grace.Tests.Classes.Simple.DependentService`1[Grace.Tests.Classes.Simple.IBasicService] 
+2 Importing Grace.Tests.Classes.Simple.IBasicService  for constructor parameter value
 ```
 
 ### CircularDependencyDetectedException
@@ -84,18 +92,23 @@ Dropped 42 entries
 
 ```
 
-### GeneralLocateException
-This exception is thrown when another exception has been caught and needs to be wrapped. The reason for wrapping the exception is to allow you to see the history of the exception and which strategy generated the exception
+### NullValueProvidedException
+This exception is thrown when null is returned from a factor or instance. 
 
-Below is an exception message from one of Grace's unit test
+Below is an example unit test and the exception message thrown.
+
 ```
-General exception was thrown while trying to activate strategy
+[Fact]
+public void NoArgFactory_Null_Return_Throws_Exception()
+{
+  var container = new DependencyInjectionContainer();
 
-Some exception
+  container.Configure(c => c.ExportFactory<IBasicService>(() => null));
 
-1 Locate by type IImportConstructorService in scope 'RootScope' 
-2 Activating type ImportConstructorService 
-3 Importing  constructor parameter basicService using type IBasicService
-4 Activating type IBasicService 
+  Assert.Throws<NullValueProvidedException>(() => container.Locate<DependentService<IBasicService>>());
+}
 
+Null value provided from factory
+1 Importing Grace.Tests.Classes.Simple.DependentService`1[Grace.Tests.Classes.Simple.IBasicService] 
+2 Importing Grace.Tests.Classes.Simple.IBasicService  for constructor parameter value
 ```

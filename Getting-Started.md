@@ -37,6 +37,8 @@ Now it's time to locate an export, you have two choices Locate and LocateAll.
 * **Locate** - Locates a single instance by either name or Type, there are multiple overloads with optional parameters for each to allow you the greatest flexibility over which exports you construct. When there are multiple exports by the name or type they are sorted based on Environment then priority and the first one meeting conditions will be returned. 
 * **LocateAll** - Locates a collection of exports, if no filter is provided all exports that meet the conditions for exporting will be included in the return set. When locating by Type you can use the generic overload which returns back an IEnumerable&lt;T&gt; versus the IEnumerable&lt;object&gt; returned by other overloads. 
 
+Note: If you don't need to filter or sort then I recommend using Locate&lt;IEnumerable&lt;T&gt;&gt; instead of LocateAll.
+
 ## Advanced Topics
 
 * [Collections](https://github.com/ipjohnson/Grace/wiki/Collections) - importing collections is supported by grace IEnumerable, IList, Array and more

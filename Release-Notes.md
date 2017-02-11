@@ -2,7 +2,9 @@
 ### 5.0.1
 * [#55](/ipjohnson/Grace/issues/55) - make property and parameter name lookup case agnostic
 * [#56](/ipjohnson/Grace/issues/56) - Add Inject method to inject properties and methods of constructed objects.
-
+* [#57](/ipjohnson/Grace/issues/57) - Add TrackDisposableTransient option to container configuration
+* [#58](/ipjohnson/Grace/issues/58) - Add property to ICompiledLifestyle to categories lifestyle as transient, scoped, or singleton
+* [#59](/ipjohnson/Grace/issues/59) - Fix typo in method name for ICompiledLifestyle
 
 ### 5.0.0
 [Change Notes](/ipjohnson/Grace/blob/master/Changes-For-5.0.md) - this release is a major rework/rewrite.

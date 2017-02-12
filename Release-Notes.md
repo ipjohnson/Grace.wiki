@@ -1,5 +1,6 @@
 
 ### 5.0.1
+* [#54](/ipjohnson/Grace/issues/54) - shortens message for recursive exceptions
 * [#55](/ipjohnson/Grace/issues/55) - make property and parameter name lookup case agnostic
 * [#56](/ipjohnson/Grace/issues/56) - Add Inject method to inject properties and methods of constructed objects.
 * [#57](/ipjohnson/Grace/issues/57) - Add TrackDisposableTransient option to container configuration

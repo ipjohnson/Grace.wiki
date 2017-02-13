@@ -5,7 +5,7 @@ To import all members of a specific type you can call ImportMember&lt;T&gt;. For
 
 ```
 // import all public properties and fields of type ILogger
-container.Configure(c => c.ImportMember<ILogger>(MembersThat.AreProperty()));
+container.Configure(c => c.ImportMember<ILogger>());
 
 // import all int properties that end with Id
 container.Configure(c => c.ImportMember<int>(MembersThat.EndWith("Id")));

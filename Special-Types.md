@@ -12,4 +12,4 @@ In addition to collections there are other types that the container will auto re
 
 * **Func&lt;T&gt;** - when importing a Func the container will create a delegate on the fly that will locate T from the requesting scope
 
-* **Custom Delegate** - when a delegate that has a return type is request the framework will create an export strategy that will create a delegate that will pass it's parameters through to be used during the construction of the object graph.
+* **Custom Delegate** - when a delegate that has a return type is requested the framework will create an export strategy that will create a delegate that will pass it's parameters through to be used during the construction of the object graph.

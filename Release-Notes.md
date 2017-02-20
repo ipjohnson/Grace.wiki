@@ -1,5 +1,5 @@
 
-### 5.0.1
+### 5.1.0
 * [#54](/ipjohnson/Grace/issues/54) - shorten message for recursive exceptions
 * [#55](/ipjohnson/Grace/issues/55) - make property and parameter name lookup case agnostic
 * [#56](/ipjohnson/Grace/issues/56) - Add Inject method to inject properties and methods of constructed objects.

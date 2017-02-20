@@ -1,3 +1,5 @@
+### 5.1.1
+* [#67](/ipjohnson/Grace/issues/54) - Fixes problem with recursive loop when applying decorator before lifestyle.
 
 ### 5.1.0
 * [#54](/ipjohnson/Grace/issues/54) - shorten message for recursive exceptions

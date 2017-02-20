@@ -1,10 +1,10 @@
 
 ### 5.0.1
-* [#54](/ipjohnson/Grace/issues/54) - shortens message for recursive exceptions
+* [#54](/ipjohnson/Grace/issues/54) - shorten message for recursive exceptions
 * [#55](/ipjohnson/Grace/issues/55) - make property and parameter name lookup case agnostic
 * [#56](/ipjohnson/Grace/issues/56) - Add Inject method to inject properties and methods of constructed objects.
 * [#57](/ipjohnson/Grace/issues/57) - Add TrackDisposableTransient option to container configuration
-* [#58](/ipjohnson/Grace/issues/58) - Add property to ICompiledLifestyle to categories lifestyle as transient, scoped, or singleton
+* [#58](/ipjohnson/Grace/issues/58) - Add property to ICompiledLifestyle to categorizes lifestyle as transient, scoped, or singleton
 * [#59](/ipjohnson/Grace/issues/59) - Fix typo in method name for ICompiledLifestyle
 * [#61](/ipjohnson/Grace/issues/61) - Add conditions for decorators
 * [#62](/ipjohnson/Grace/issues/62) - Add support for `Func<Type,object>`

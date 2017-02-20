@@ -1,6 +1,6 @@
 Grace as a library does not do any interception itself. The intention is for developers to use a library such as Castle.Core to do proxy generation.
 
-Below is an example of a C# extension to used to wire up Castle Proxies for interception. 
+Below is an example of a C# extension that can be used to wire up Castle Proxies for interception. 
 
 ```
 var container = new DependencyInjectionContainer

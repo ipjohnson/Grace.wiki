@@ -6,6 +6,11 @@
 * [#57](/ipjohnson/Grace/issues/57) - Add TrackDisposableTransient option to container configuration
 * [#58](/ipjohnson/Grace/issues/58) - Add property to ICompiledLifestyle to categories lifestyle as transient, scoped, or singleton
 * [#59](/ipjohnson/Grace/issues/59) - Fix typo in method name for ICompiledLifestyle
+* [#61](/ipjohnson/Grace/issues/61) - Add conditions for decorators
+* [#62](/ipjohnson/Grace/issues/62) - Add support for `Func<Type,object>`
+* [#63](/ipjohnson/Grace/issues/63) - Check IExportLocatorScope for missing dependencies
+* [#64](/ipjohnson/Grace/issues/64) - Add Use method to WithCtorParam interface
+* [#65](/ipjohnson/Grace/issues/65) - Add WithCtorParam for decorator
 
 ### 5.0.0
 [Change Notes](/ipjohnson/Grace/blob/master/Changes-For-5.0.md) - this release is a major rework/rewrite.

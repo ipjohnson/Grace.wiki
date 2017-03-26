@@ -1,6 +1,9 @@
-### 5.2.0
+### 6.0.0
 * [#67](/ipjohnson/Grace/issues/67) - Fixes problem with recursive loop when applying decorator before lifestyle.
-* [#68](/ipjohnson/Grace/issues/68)
+* [#68](/ipjohnson/Grace/issues/68) - Make ImportMember return IExportRegistrationBlock 
+* [#69](/ipjohnson/Grace/issues/69) - Handle null from GetAttributes
+* [#70](/ipjohnson/Grace/issues/70) - Add digital signature for assemblies
+* [#71](/ipjohnson/Grace/issues/71) - Add support for exporting and locating by name only no type.
 
 ### 5.1.0
 * [#54](/ipjohnson/Grace/issues/54) - shorten message for recursive exceptions

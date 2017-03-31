@@ -1,3 +1,7 @@
+### 6.0.1
+* [#72](/ipjohnson/Grace/issues/72) - Generate smaller unique strings 
+* [#73](/ipjohnson/Grace/issues/73) - Fix for VS 2017 Android project nuget package
+
 ### 6.0.0
 * [#67](/ipjohnson/Grace/issues/67) - Fixes problem with recursive loop when applying decorator before lifestyle.
 * [#68](/ipjohnson/Grace/issues/68) - Make ImportMember return IExportRegistrationBlock 

@@ -26,3 +26,10 @@ container.Configure(c => c.Export<SomeType>().
 ```
 
 Note: SortBy is provided so you can do more advanced sorting than just by property
+
+### Custom IEnumerable&lt;T&gt;
+By default IEnumerable&lt;T&gt; is T[]. If you want to return something different for IEnumerable&lt;T&gt; you can implement IEnumerableCreator and provide it when constructing the container 
+
+```
+var container = new DependencyInjectionContainer(c => c.Behaviors.CustomEnumerableCreator = <YourCreator>);
+```

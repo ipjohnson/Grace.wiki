@@ -15,7 +15,7 @@ var container = new DependencyInjectionContainer
 public static class InterceptExtensions
 {
   public static IFluentDecoratorStrategyConfiguration Intercept<TService, TInterceptor>(
-            this IExportRegistrationBlock block) where TInterceptor : IInterceptor
+            this IExportRegistrationBlock block) where TInterceptor : TService
   {
      Type decoratorType;
 

@@ -6,6 +6,7 @@
 * [#78](/ipjohnson/Grace/issues/78) - Add support for dynamically picking constructor based on context
 * [#79](/ipjohnson/Grace/issues/79) - Configure constructor selection per export not just per container
 * [#80](/ipjohnson/Grace/issues/80) - Support property injection for more complex scenarios
+* [#84](/ipjohnson/Grace/issues/84) - Bug fix for complex missing export scenario 
 
 ### 6.0.1
 * [#72](/ipjohnson/Grace/issues/72) - Generate smaller unique strings 

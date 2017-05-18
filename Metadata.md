@@ -11,7 +11,8 @@ public void Meta_Matches()
 {
    var container = new DependencyInjectionContainer();
 
-   container.Configure(c => c.Export<BasicService>().As<IBasicService>().WithMetadata("Hello", "World"));
+   container.Configure(
+       c => c.Export<BasicService>().As<IBasicService>().WithMetadata("Hello", "World"));
 
    var meta = container.Locate<Meta<IBasicService>>();
 
@@ -36,7 +37,8 @@ public void Meta_Enumerable()
       c.Export<MultipleService5>().As<IMultipleService>().WithMetadata("Key", 5);
    });
 
-   var multipleServices = container.Locate<IEnumerable<Meta<IMultipleService>>>().ToArray();
+   var multipleServices = 
+         container.Locate<IEnumerable<Meta<IMultipleService>>>().ToArray();
             
    Assert.Equal(5, multipleServices.Length);
 

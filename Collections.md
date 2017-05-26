@@ -1,4 +1,4 @@
-Below is a list of collections that can imported and what class implements them
+Below is a list of collections that can be imported and what class implements them
 
 * **IList&lt;T&gt;** - implemented using List&lt;T&gt;
 * **ICollection&lt;T&gt;** - implemented using List&lt;T&gt;

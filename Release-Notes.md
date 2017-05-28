@@ -1,3 +1,11 @@
+### 6.2.0
+* [#83](/ipjohnson/Grace/issues/83) - Support clearing exports from registration block
+* [#87](/ipjohnson/Grace/issues/87) - Strongly typed Metadata support
+* [#89](/ipjohnson/Grace/issues/89) - Deprecate ExportInstance(delegate) methods
+* [#90](/ipjohnson/Grace/issues/90) - Disposal order incorrect for Singleton
+* [#91](/ipjohnson/Grace/issues/91) - Fix for `Func<IEnumerable<T>`
+* [#92](/ipjohnson/Grace/issues/92) - Lifestyle disposal for Generic exports
+
 ### 6.1.0
 * [#74](/ipjohnson/Grace/issues/74) - Allow null return from factory when not required or default provided 
 * [#75](/ipjohnson/Grace/issues/75) - Convert project to vs 2017

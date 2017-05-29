@@ -7,7 +7,7 @@ Below is a list of collections that can be imported and what class implements th
 * **IReadOnlyList&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
 * **IReadOnlyCollection&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
 * **T[ ]** - an array will be created with a length matching the number of imports returned
-* **ImmutableList<T>** - System.Collections.Immutable.* classes are supported
+* **ImmutableList&lt;T&gt;** - System.Collections.Immutable.* classes are supported
 * **Custom Collections** - any class that has a public constructor that takes `IEnumerabe<T>` or `T[]`
 
 ### Filtering Exports

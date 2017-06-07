@@ -1,4 +1,4 @@
-Starting in version 5.0 the injection context has been split into two distinct entities StatInjectionContext and IInjectionContext. 
+Starting in version 5.0 the injection context has been split into two distinct entities StaticInjectionContext and IInjectionContext. 
 
 ### StaticInjectionContext
 The static injection context represents static information that can be gleaned at configuration time. Current injection information is available as well as information about parents in the object graph.

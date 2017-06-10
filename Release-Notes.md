@@ -1,3 +1,7 @@
+### 6.2.1
+* [#44](/ipjohnson/Grace/issues/44) - Adding IfNotRegistered and OnlyIf methods for Export methods
+* [#95](/ipjohnson/Grace/issues/95) - Adding AddModule method for registration block
+
 ### 6.2.0
 * [#83](/ipjohnson/Grace/issues/83) - Support clearing exports from registration block
 * [#87](/ipjohnson/Grace/issues/87) - Strongly typed Metadata support

@@ -1,3 +1,12 @@
+### 6.2.2
+* [#109](/ipjohnson/Grace/issues/109) - Best matching constructor selection take known values into account
+* [#108](/ipjohnson/Grace/issues/108) - Dynamic constructor selection bug not inspecting correct type
+* [#107](/ipjohnson/Grace/issues/107) - Simplified property injection IL
+* [#106](/ipjohnson/Grace/issues/106) - Add UsingFallbackExpression to result expression
+* [#105](/ipjohnson/Grace/issues/105) - Create generic base strategy for easy strategy extensions
+* [#100](/ipjohnson/Grace/issues/100) - `ImmutableLinkedList<T>` implement `IReadOnlyList<T>`
+* [#99](/ipjohnson/Grace/issues/99) - Carrylocate key through wrappers
+
 ### 6.2.1
 * [#44](/ipjohnson/Grace/issues/44) - Adding IfNotRegistered and OnlyIf methods for Export methods
 * [#95](/ipjohnson/Grace/issues/95) - Adding AddModule method for registration block

@@ -1,5 +1,5 @@
 ### 6.2.3
-* [#111](/ipjohnson/Grace/issues/109) - Address problem with ASP.Net Core 2.0 support
+* [#111](/ipjohnson/Grace/issues/111) - Fixes problem with ASP.Net Core 2.0 support
 
 ### 6.2.2
 * [#109](/ipjohnson/Grace/issues/109) - Best matching constructor selection take known values into account

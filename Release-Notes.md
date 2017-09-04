@@ -1,3 +1,8 @@
+### 6.3.0
+* [#115](/ipjohnson/Grace/issues/115) - Created Grace.Factory to be similar to NInject
+* [#113](/ipjohnson/Grace/issues/113) - Add ExportExpression to allow for more complex registrations
+* [#112](/ipjohnson/Grace/issues/112) - Add DefinesNamedScope to match NInject
+
 ### 6.2.3
 * [#111](/ipjohnson/Grace/issues/111) - Fixes problem with ASP.Net Core 2.0 support
 

@@ -11,11 +11,12 @@ container.Configure(c => c.ImportMembers<ILogger>());
 container.Configure(c => c.ImportMembers<int>(MembersThat.EndWith("Id")));
 ```
 ### ExportInitialize
-Apply cross cutting initialization logic to all exports 
+Apply cross cutting initialization logic to all exports of a particular type.
 
 ```C#
 // execute SomeMethod on all types that implement ISomeInterface
-container.Configure(c => c.ExportInitialize<ISomeInterface>(instance => instance.SomeMethod());
+container.Configure(
+     c => c.ExportInitialize<ISomeInterface>(instance => instance.SomeMethod());
 ```
 
 ### IActivationStrategyInspector

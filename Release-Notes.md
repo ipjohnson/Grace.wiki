@@ -1,4 +1,7 @@
 ### 6.3.0
+* [#120](/ipjohnson/Grace/issues/120) - Add ExportInitialize&lt;T&gt; for cross cutting initialization
+* [#119](/ipjohnson/Grace/issues/119) - Fix ImportAttribute key problem
+* [#118](/ipjohnson/Grace/issues/118) - Fix ImportMembers base properties not being injected
 * [#116](/ipjohnson/Grace/issues/116) - Add ExcludeTypeFromAutoRegistration
 * [#115](/ipjohnson/Grace/issues/115) - Created Grace.Factory to be similar to NInject
 * [#113](/ipjohnson/Grace/issues/113) - Add ExportExpression to allow for more complex registrations

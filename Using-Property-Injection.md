@@ -11,5 +11,7 @@ If you only need to use it for a single type, you can do it during the type regi
 
 ```C#
 container.Configure(
-    c => c.Export<Logger>().ImportMembers(MembersThat.HaveAttribute<ImportAttribute>()).As<ILogger>());
+    c => c.Export<Logger>()
+        .ImportMembers(MembersThat.HaveAttribute<ImportAttribute>())
+        .As<ILogger>());
 ```

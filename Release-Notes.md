@@ -1,3 +1,7 @@
+### 6.3.1
+* [#138](/ipjohnson/Grace/issues/138) - Fix bug in dynamic constructor resolution when specifying parameters 
+* [#145](/ipjohnson/Grace/issues/145) - Fix problem with keyed generic resolution
+
 ### 6.3.0
 * [#120](/ipjohnson/Grace/issues/120) - Add ExportInitialize&lt;T&gt; for cross cutting initialization
 * [#119](/ipjohnson/Grace/issues/119) - Fix ImportAttribute key problem

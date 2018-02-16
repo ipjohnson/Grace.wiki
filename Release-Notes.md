@@ -1,6 +1,7 @@
 ### 6.3.2
 * [#148](/ipjohnson/Grace/issues/148) - Fix for bulk registration ByInterface
-* [#151](/ipjohnson/Grace/issues/151) - Fix for race condition in ReflectionService.GetPropertiesFromObject 
+* [#151](/ipjohnson/Grace/issues/151) - Fix for race condition in ReflectionService.GetPropertiesFromObject
+* [#151](/ipjohnson/Grace/issues/151) - Fix to locate from context if no dependency found 
 
 ### 6.3.1
 * [#138](/ipjohnson/Grace/issues/138) - Fix bug in dynamic constructor resolution when specifying parameters 

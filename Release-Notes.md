@@ -1,3 +1,6 @@
+### 6.3.3
+* [#149](/ipjohnson/Grace/issues/149) - Fix for decorator application
+
 ### 6.3.2
 * [#148](/ipjohnson/Grace/issues/148) - Fix for bulk registration ByInterface
 * [#151](/ipjohnson/Grace/issues/151) - Fix for race condition in ReflectionService.GetPropertiesFromObject

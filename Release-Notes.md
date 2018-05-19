@@ -1,3 +1,7 @@
+### 6.3.4
+* [#159](/ipjohnson/Grace/issues/159) - Adding support for SourceLink
+* [#156](/ipjohnson/Grace/issues/156) - Fix for circular reference with factory.
+
 ### 6.3.3
 * [#149](/ipjohnson/Grace/issues/149) - Fix for decorator application
 

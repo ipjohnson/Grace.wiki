@@ -1,5 +1,5 @@
 ### 6.3.4
-* [#159](/ipjohnson/Grace/issues/159) - Adding support for SourceLink
+* [#159](/ipjohnson/Grace/issues/159) - Adding support for Source Link
 * [#156](/ipjohnson/Grace/issues/156) - Fix for circular reference with factory.
 
 ### 6.3.3

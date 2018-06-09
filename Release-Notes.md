@@ -1,3 +1,9 @@
+### 6.4.0
+* [#172](/ipjohnson/Grace/issues/172) - fixed issue where IInjectionScope is not returned when resolved directly from scope
+* [#170](/ipjohnson/Grace/issues/170) - wrong scope used when multiple child scopes used
+* [#169](/ipjohnson/Grace/issues/169) - Add IMissingDependencyExpressionProvider
+* [#160](/ipjohnson/Grace/issues/160) - PR for adding method injection info
+
 ### 6.3.4
 * [#159](/ipjohnson/Grace/issues/159) - Adding support for Source Link
 * [#156](/ipjohnson/Grace/issues/156) - Fix for circular reference with factory.

@@ -2,13 +2,13 @@ Below is a list of collections that can be imported and what class implements th
 
 * **IList&lt;T&gt;** - implemented using List&lt;T&gt;
 * **ICollection&lt;T&gt;** - implemented using List&lt;T&gt;
-* **IEnumerable&lt;T&gt;** - implemented using List&lt;T&gt;
+* **IEnumerable&lt;T&gt;** - implemented using T[ ]
 * **ReadOnlyCollection&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
 * **IReadOnlyList&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
 * **IReadOnlyCollection&lt;T&gt;** - implemented using ReadOnlyCollection&lt;T&gt;
 * **T[ ]** - an array will be created with a length matching the number of imports returned
 * **ImmutableList&lt;T&gt;** - System.Collections.Immutable.* classes are supported
-* **Custom Collections** - any class that has a public constructor that takes `IEnumerabe<T>` or `T[]`
+* **Custom Collections** - any class that has a public constructor that takes `IEnumerabe<T>` or `T[ ]`
 
 ### Filtering Exports
 In certain situation is can be useful to import only certain exports and not others. To help address this usecase you can provide a filter to be applied when locating exports. Below is an example of importing classes that are attributed with CustomAttribute. 

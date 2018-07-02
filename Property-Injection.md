@@ -1,5 +1,3 @@
-Use the `[Import]` attribute on properties that you need to be injected.
-
 To automatically populate these properties for everything in the container, call the following:
 
 ```C#

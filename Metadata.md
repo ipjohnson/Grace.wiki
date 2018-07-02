@@ -1,4 +1,4 @@
-Sometimes it's useful to resolve metadata along with your dependency, for Grace provides a `Meta<T>` class. The following data is provided as part of the Metadata property
+Sometimes it's useful to resolve metadata along with your dependency, Grace provides a `Meta<T>` class. The following data is provided as part of the Metadata property
 
 * Type that is being activated
 * Types that this strategy is exported as (including keyed interfaces)
@@ -17,9 +17,6 @@ public void Meta_Matches()
    var meta = container.Locate<Meta<IBasicService>>();
 
    Assert.NotNull(meta);
-   Assert.False(meta.Metadata.MetadataMatches("Hello","Earth"));
-   Assert.False(meta.Metadata.MetadataMatches("GoodBye", "Earth"));
-   Assert.False(meta.Metadata.MetadataMatches("Hello", null));
    Assert.True(meta.Metadata.MetadataMatches("Hello", "World"));
 }
        

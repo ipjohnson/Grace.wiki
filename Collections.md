@@ -19,7 +19,7 @@ container.Configure(c => c.Export<SomeType>().
 ```
 
 ### Sorting Collections
-Another common use case when working with collection is applying a sort order. By default exports are ordered by their environment, priority (assigned when exported) and finally class name. If this order doesn't work then you have the option of applying a sort order during importing. Below is an example of sorting a readonly collection by the Name property on ISomeDependency. 
+Another common use case when working with collection is applying a sort order. By default exports are ordered by priority or if no priority is specified for any of the exports then by registration order. If this order doesn't work then you have the option of applying a sort order during importing. Below is an example of sorting a readonly collection by the Name property on ISomeDependency. 
 ```CSharp
 container.Configure(c => c.Export<SomeType>().
                            WithCtorCollectionParam<IReadOnlyCollection<ISomeDependency>,ISomeDependency>().

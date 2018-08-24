@@ -1,3 +1,9 @@
+### 6.4.1
+* [#186](/ipjohnson/Grace/issues/186) - Fix for issue with PerScopeSingleton, keyed and required = false
+* [#185](/ipjohnson/Grace/issues/185) - Fix for custom wrapped, keyed exports resolved directly from the container
+* [#181](/ipjohnson/Grace/issues/181) - Import Attribute processing by default for constructor parameters
+
+
 ### 6.4.0
 * [#172](/ipjohnson/Grace/issues/172) - fixed issue where IInjectionScope is not returned when resolved directly from scope
 * [#170](/ipjohnson/Grace/issues/170) - wrong scope used when multiple child scopes used

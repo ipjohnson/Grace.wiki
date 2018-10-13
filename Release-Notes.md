@@ -1,3 +1,8 @@
+### 6.4.2
+* [#192](/ipjohnson/Grace/issues/192) - Fix for issue with exported decorators
+* [#193](/ipjohnson/Grace/issues/193) - Add ExportAsKeyed C# extension
+* [#194](/ipjohnson/Grace/issues/194) - Add registration methods for non generic registration.
+
 ### 6.4.1
 * [#186](/ipjohnson/Grace/issues/186) - Fix for issue with PerScopeSingleton, keyed and required = false
 * [#185](/ipjohnson/Grace/issues/185) - Fix for custom wrapped, keyed exports resolved directly from the container

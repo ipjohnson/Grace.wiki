@@ -1,3 +1,10 @@
+### 7.0.0
+* [#214](/ipjohnson/Grace/issues/214) - fix for parameters with default struct values
+* [#209](/ipjohnson/Grace/issues/209) - Change support for custom LifetimeScope construction (breaking change)
+* [#208](/ipjohnson/Grace/issues/208) - Change default scope provider support (breaking change)
+* [#207](/ipjohnson/Grace/issues/207) - IExportLocatorService inherit IServiceProvider
+* [#206](/ipjohnson/Grace/issues/206) - Asp.Net Core 3.0 support
+
 ### 6.4.2
 * [#192](/ipjohnson/Grace/issues/192) - Fix for issue with exported decorators
 * [#193](/ipjohnson/Grace/issues/193) - Add ExportAsKeyed C# extension

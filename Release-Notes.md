@@ -1,9 +1,15 @@
 ### 7.0.0
+* [#218](/ipjohnson/Grace/issues/218) - fix for using multiple MetadataAttribute on one class
+* [#217](/ipjohnson/Grace/issues/217) - add logo for Grace from @silkfire
+* [#216](/ipjohnson/Grace/issues/216) - throw exception when registering closed implementation as open exports
 * [#214](/ipjohnson/Grace/issues/214) - fix for parameters with default struct values
+* [#213](/ipjohnson/Grace/issues/213) - order of IEnumerable with open and closed exports now are in order of registration (breaking change)
+* [#212](/ipjohnson/Grace/issues/212) - fix for WhatDoIHave not showing keyed exports
 * [#209](/ipjohnson/Grace/issues/209) - Change support for custom LifetimeScope construction (breaking change)
 * [#208](/ipjohnson/Grace/issues/208) - Change default scope provider support (breaking change)
 * [#207](/ipjohnson/Grace/issues/207) - IExportLocatorService inherit IServiceProvider
 * [#206](/ipjohnson/Grace/issues/206) - Asp.Net Core 3.0 support
+* [#205](/ipjohnson/Grace/issues/205) - Add ByKeyed&lt;T&gt; extention
 
 ### 6.4.2
 * [#192](/ipjohnson/Grace/issues/192) - Fix for issue with exported decorators

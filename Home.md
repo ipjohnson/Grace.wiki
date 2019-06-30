@@ -2,4 +2,4 @@
 
 [API Documentation](http://www.nudoq.org/#!/Packages/Grace/Grace/DependencyInjectionContainer) - API document is hosted on NuDoq
 
-[Release Notes](https://github.com/ipjohnson/Grace/wiki/Release-Notes)
+[Release Notes](https://github.com/ipjohnson/Grace/wiki/Release-Notes) - Release notes for each release

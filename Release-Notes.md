@@ -1,3 +1,8 @@
+### 7.1.0
+* [#230](/ipjohnson/Grace/issues/230) - fix for `Scoped<>` where it wasn't working correct in IEnumerable
+* [#229](/ipjohnson/Grace/issues/229) - fix for generic type with complex constraint
+* [#228](/ipjohnson/Grace/issues/228) - add SingletonPerKey lifestyle
+
 ### 7.0.0
 * [#218](/ipjohnson/Grace/issues/218) - fix for using multiple MetadataAttribute on one class
 * [#217](/ipjohnson/Grace/issues/217) - add logo for Grace from @silkfire

@@ -1,3 +1,7 @@
+### 7.1.1 
+* [#245](/ipjohnson/Grace/issues/245) - Change to the activation type returned when exporting `<object>` constant
+* [#241](/ipjohnson/Grace/issues/241) - fix for GetPropertiesFromObject to return base properties
+
 ### 7.1.0
 * [#230](/ipjohnson/Grace/issues/230) - fix for `Scoped<>` where it wasn't working correct in IEnumerable
 * [#229](/ipjohnson/Grace/issues/229) - fix for generic type with complex constraint

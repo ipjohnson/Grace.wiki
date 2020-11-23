@@ -1,3 +1,11 @@
+### 7.2.0
+* [#266](/ipjohnson/Grace/issues/266) - Fixed typo in method name GetMemeberType
+* [#264](/ipjohnson/Grace/issues/264) - Added option to do non-rooted singleton dependencies
+* [#261](/ipjohnson/Grace/issues/261) - Adjust AttributeUsage for ExportAttribute
+* [#256](/ipjohnson/Grace/issues/256) - SingletonPerKey disposing per request in Aspnet
+* [#255](/ipjohnson/Grace/issues/255) - Add the ability to prioritize decorators
+* [#254](/ipjohnson/Grace/issues/254) - ExportDecorator signature changed to return configuration object
+
 ### 7.1.1 
 * [#245](/ipjohnson/Grace/issues/245) - Change to the activation type returned when exporting `<object>` constant
 * [#241](/ipjohnson/Grace/issues/241) - fix for GetPropertiesFromObject to return base properties

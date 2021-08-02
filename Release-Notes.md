@@ -1,3 +1,7 @@
+### 7.2.1
+* [#283](/ipjohnson/Grace/issues/283) - Implemented IExportStrategyProviderAttribute to allow for custom strategy attributes
+* [#277](/ipjohnson/Grace/issues/277) - fixed issue where attribute is being processed twice.
+
 ### 7.2.0
 * [#266](/ipjohnson/Grace/issues/266) - Fixed typo in method name GetMemeberType
 * [#264](/ipjohnson/Grace/issues/264) - Added option to do non-rooted singleton dependencies
